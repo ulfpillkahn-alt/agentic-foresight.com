@@ -56,7 +56,7 @@ Ganzseiten-Screenshots nicht — für Screenshots `loading="eager"` in einer Kop
 
 `js/track.js` meldet an `https://pillkahn.de/api/af/visits.php` (lokal
 `http://127.0.0.1:8783/api/af/visits.php`, `php -S 127.0.0.1:8783`).
-Merker `af-besuch` (sessionStorage). Kennungen: `cta-angebot`, `hebel-scout`,
+Merker `af-besuch` (sessionStorage). Kennungen: `cta-angebot`, `cta-foresight-agent`, `hebel-scout`,
 `hebel-outlook`, `hebel-tunnel`, `about-pillkahn`, `about-publikationen`,
 `about-oekosystem`, `paper-ssrn`, `sprache-en`, `sprache-de`, `datenschutz`.
 Der PHP-Zähler liegt im pillkahn.de-Ordner unter `api/af/` (Upload nur mit Freigabe).

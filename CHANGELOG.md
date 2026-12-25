@@ -1,5 +1,10 @@
 # Changelog agentic-foresight.com
 
+## 25.12.2026 — Flyer „Foresight-Agent“
+
+- Startseite: Flyer vor dem Aufruf, verlinkt auf `https://operation-zukunft.de/foresight-agent.html`
+  (Kennung `cta-foresight-agent`). Preis und Texte dort zuerst ändern, dann hier. Auftrag Prof, 25.12.2026.
+
 ## 21.11.2026 — IndexNow-Schlüsseldatei
 
 - `ca3edc18a4765a429a3d8bb2b720b140.txt` im Wurzelverzeichnis (Inhalt genau der Schlüssel, für Bing/IndexNow). Erstmeldung der Sitemap mit indexnow.sh (Ordner Meine Ablage).
