@@ -1,5 +1,10 @@
 # Changelog agentic-foresight.com
 
+## 27.12.2026 — Flyer „Foresight-Agent“: Preis
+
+- Startseite: Preis im Flyer „ab 295 €“ → „ab 495 €“, wie auf `https://operation-zukunft.de/foresight-agent.html`.
+  Auftrag Prof, 27.12.2026.
+
 ## 25.12.2026 — Flyer „Foresight-Agent“
 
 - Startseite: Flyer vor dem Aufruf, verlinkt auf `https://operation-zukunft.de/foresight-agent.html`
